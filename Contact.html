@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Enter your description here" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>RAYAN SPORTS</title>
+
+    <style>
+        .contact-container {
+            width: 90%;
+            max-width: 900px;
+            margin: 50px auto;
+            background: #111;
+            border: 2px solid #00ff00;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 0 20px #00ff00;
+        }
+
+        .contact-container h2 {
+            text-align: center;
+            color: #00ff00;
+            margin-bottom: 15px;
+        }
+
+        .contact-container p {
+            text-align: center;
+            color: #ccc;
+            margin-bottom: 30px;
+        }
+
+        .contact-info {
+            margin-bottom: 30px;
+        }
+
+        .contact-info div {
+            background: #000;
+            color: white;
+            border: 1px solid #00ff00;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 15px;
+            background: #000;
+            color: #fff;
+            border: 1px solid #00ff00;
+            border-radius: 8px;
+            outline: none;
+        }
+
+        .contact-form textarea {
+            resize: none;
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 15px;
+            background: #00ff00;
+            color: #000;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .contact-form button:hover {
+            background: #00cc00;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <header class="">
+        <nav class="navbar navbar-expand-lg navbar-dark  ">
+            <div class="container-fluid">
+                <a class="navbar-brand " href="" style="display: flex; flex-direction: column;"><span
+                        style="color: rgb(12, 197, 12); font-size: 30px; font-weight: 560; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">RAYAN</span><span
+                        style=" margin-top: -2px; font-size: 18px; ">SPORTS CLUB</span></a>
+                <button data-bs-toggle="collapse" data-bs-target="#anchor" class=" navbar-toggler"><span
+                        class="navbar-toggler-icon  "></span></button>
+                <div class="collapse navbar-collapse" id="anchor">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item "><a class="nav-link " href="index.html">Home</a></li>
+                        <li class="nav-item "><a class="nav-link " href="indoor.html">Indoor</a></li>
+                        <li class="nav-item "><a class="nav-link" href="Outdoor.html">Outdoor</a></li>
+                        <li class="nav-item "><a class="nav-link" href="Activties.html">Activties</a></li>
+                        <li class="nav-item "><a class="nav-link" href="Membership.html">Membership</a></li>
+                        <li class="nav-item "><a class="nav-link" href="Gallery.html">Gallery</a></li>
+                        <li class="nav-item "><a class="nav-link" href="Feedback.html">Feedback</a></li>
+                        <li class="nav-item "><a class="nav-link active" href="Contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <a href="Membership.html"><button class="joinbtn btn  ms-5">Join Now ></button></a>
+            </div>
+        </nav>
+    </header>
+
+
+
+
+    <div class="contact-container">
+
+        <h2>Contact Us</h2>
+
+        <p>Have questions? Get in touch with us.</p>
+
+        <div class="contact-info">
+
+            <div>
+                <strong style="display: block;">📍 Address:</strong>
+                Aptech Metro Star Gate Karachi, Pakistan
+            </div>
+
+            <div>
+                <strong style="display: block;">📞 Phone:</strong>
+                +92 339 *****33
+            </div>
+
+            <div>
+                <strong style="display: block;">✉ Email:</strong>
+                Aptech437@gmail.com
+            </div>
+
+        </div>
+
+        <form class="contact-form">
+
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <textarea rows="6" placeholder="Your Message" required></textarea>
+
+            <button type="submit" onclick="sendMessage()">Send Message</button>
+
+        </form>
+
+    </div>
+
+
+
+
+
+
+
+    <footer class="contaier-fluid mb-3" style="margin-top: 100px;">
+        <div class="row mx-2 ">
+
+            <div class="col-lg-3 col-md-6 col-sm-12 mb-5"
+                style="display: flex; flex-direction: column; margin-top: -20px; ">
+                <span
+                    style="color: rgb(12, 197, 12); font-size: 33px; font-weight: 560; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">RAYAN</span><span
+                    style=" margin-top: -2px; font-size: 17px; color: white; ">SPORTS CLUB</span>
+                <div class="d-flex flex-column mt-3 " style="color: rgb(190, 183, 183);">
+                    <span>One Platform for all </span><span> sports lovers.Play </span> <span> Complete
+                        Conquere</span>
+                </div>
+                <div class="d-flex flex-row"><i class="bi bi-facebook mx-2 text-white fb-icon"></i><i
+                        class="bi bi-linkedin mx-2 text-white linkdinicon"></i><i
+                        class="bi bi-twitter mx-2 text-white twittericon"></i><i
+                        class="bi bi-youtube mx-2 text-white outubeicon"></i></div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12" style="display: flex; flex-direction: column;">
+                <span style="font-size: 20px; color: white;" class="mb-3">Quick Links</span>
+                <a href="index.html" class="footerlinks">Home</a>
+                <a href="indoor.html" class="footerlinks">Indoor</a>
+                <a href="Outdoor.html" class="footerlinks">Outdoor Sports</a>
+                <a href="Gallery.html" class="footerlinks">Gallery</a>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12" style="display: flex; flex-direction: column;">
+                <span style="font-size: 20px; color: white;" class="mb-3">Support</span>
+                <a href="" class="footerlinks">About</a>
+                <a href="#" class="footerlinks">Contact</a>
+                <a href="#" class="footerlinks">Terms & conditions</a>
+                <a href="#" class="footerlinks">Privacy Policy</a>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12" style="display: flex; flex-direction: column;">
+                <span style="font-size: 20px; color: white;" class="mb-3"> New sletter</span>
+                <p style="color: rgb(190, 183, 183);">Subscribe to get updates on offers & tournaments</p>
+                <div> <input type="search" placeholder="Enter Your email"><a href="#" class="subbtn"> <i
+                            class="bi bi-clipboard-check-fill clipbtn text-white"></i></a></div>
+
+            </div>
+
+        </div>
+    </footer>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+    <script src="script.js">
+        url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+    </script>
+    <script>
+        function sendMessage() {
+            alert("📩 Thank you! Your message has been sent successfully.");
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,499 @@
+body {
+    background: linear-gradient(to right, rgb(0, 0, 0), rgb(0, 0, 0));
+}
+
+nav {
+    margin-left: 20px;
+    margin-right: 20px;
+    background-color: black;
+}
+
+.navbar-brand {
+    text-decoration: none;
+    color: rgb(236, 226, 226) !important;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 10px;
+}
+
+.navbar-toggler-icon {
+    border-radius: 20%;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: rgb(239, 234, 234) !important;
+}
+
+.nav-link:hover {
+    color: green !important;
+    border-bottom: 1px green solid ;
+    transform: scale(1.1);
+}
+
+.active{
+    font-weight: bold;
+    color: green !important;
+    border-bottom: 1px green solid ;
+    border-top: 1px green solid ;
+
+    
+}
+
+.joinbtn {
+    color: green;
+    border: 1px solid rgb(18, 201, 18);
+    font-weight: 500;
+}
+@media (max-width:600px) {
+    .navbar-toggler{
+        position: absolute;
+        right: 20px;
+    }
+    .joinbtn {
+        display: none;
+    }
+    .whychoose{
+        margin: 1%;
+        width: 100%;
+    }
+   
+}
+@media (max-width:576px) {
+     .preisection{
+        text-align: center;
+        align-items: center;
+        /* width: 100%; */
+    }
+}
+
+.joinbtn:hover {
+    color: rgb(18, 201, 18);
+    border: 1px solid rgb(18, 201, 18);
+    transform: scale(1.1);
+    /* background: linear-gradient(to right,rgba(0, 128, 0, 0.523), rgba(11, 226, 11, 0.638) , rgba(255, 255, 255, 0.539)); */
+}
+
+    
+
+.espan {
+    display: block;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+a {
+    text-decoration: none;
+}
+
+.hero {
+    margin-top: 20px;
+    
+    color: white;
+}
+@media (max-width:991px){
+
+    .hero-row{
+        background-image: url(images/background\ hero.png);
+        background-size: cover;
+        padding: 50px;
+    }
+}
+.inbtn {
+    margin-top: 25px;
+    background-color: rgb(26, 161, 26);
+    color: black;
+    font-weight: 500;
+}
+
+.inbtn:hover {
+    background-color: rgb(6, 246, 6);
+}
+
+.outbtn {
+    margin-top: 25px;
+    color: rgb(254, 252, 252);
+    font-weight: 500;
+    border: 1px solid white;
+}
+
+.outbtn:hover {
+    color: green;
+    border: 1px solid green;
+}
+
+.viewbtn {
+    color: white;
+}
+
+.viewbtn:hover {
+    color: green;
+}
+
+.inrow{
+    align-items: stretch;
+}
+.outrow{
+   align-items: normal;
+}
+
+.card{
+    background: rgba(255, 255, 255, 0.021);
+    /* backdrop-filter: blur(10px); */
+
+    border: 1px solid rgba(255,255,255,0.3);
+
+    color: white;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    transition: 0.3s;
+}
+
+.card button {
+    link-decoration: url(Membership.html);
+     
+     
+}
+.card:hover{
+    transform: translateY(-5px);
+}
+
+
+.card {
+    background: transparent;
+    color: white;
+    text-align: center;
+}
+
+.card-text {
+    color: rgb(197, 192, 192);
+}
+
+.cardbtn {
+    color: rgb(4, 170, 4);
+    border: 1px solid green;
+
+}
+
+.cardbtn:hover {
+    color: white;
+    background: green;
+}
+.card-img-top{
+    width: 100%;
+    height: 200px;
+     object-fit: cover;
+}
+
+.card-img-top:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+i {
+    color: green;
+    font-size: 30px;
+    position: relative;
+    top: 20px;
+}
+
+.whychoose {
+    background: rgba(255, 255, 255, 0.055);
+    border: 1px solid black;
+    border-radius: 3%;
+}
+
+.preisection {
+    background: linear-gradient(to right, rgba(128, 0, 128, 0.315), rgba(0, 0, 255, 0.404));
+}
+
+.preibtn {
+    height: 60px;
+    visibility: 50%;
+}
+
+.premiphoto {
+    width: 200px;
+    position: relative;
+
+}
+
+.footerlinks{
+     text-decoration: none ;
+     color: rgb(190, 183, 183);
+}
+.footerlinks:hover{
+    color: green;
+}
+
+.fb-icon:hover{
+   color: rgb(17, 13, 226) !important;
+}
+
+.linkdinicon:hover{
+   color: rgb(30, 178, 236) !important;
+}
+
+.twittericon:hover{
+   color: rgb(64, 226, 226) !important;
+}
+
+.outubeicon:hover{
+   color: rgb(226, 13, 13) !important;
+}
+.subbtn {
+    position: relative;
+    bottom: 15px;
+}
+.clipbtn:hover{
+    color: green !important;
+}
+
+/* membership page styling */
+.membership-container{
+   
+    padding: 50px;
+}
+ .promo-panel {
+            
+            flex: 1;
+            background: linear-gradient(135deg, #3b1c9c, #5c20b8, #8625d9);
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            color: #ffffff;
+            position: relative;
+            min-height: 650px;
+            overflow: hidden;
+        }
+
+        
+        .promo-content h1 {
+            font-size: 2rem;
+            margin-left: 30px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+         .promo-content p {
+            font-size: 1.1rem;
+            color: #e3d8f7;
+            margin-bottom: 30px;
+             margin-left: 30px;
+        }
+        .benefits-list {
+            list-style: none;
+        }
+
+        .benefits-list li {
+            margin-top: 30px;
+            margin-left: 5%;
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+            color: #e2d9f3;
+        }
+         .benefits-list li::before {
+            content: "✓";
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            text-align: center;
+            line-height: 20px;
+            margin-right: 12px;
+            color: #00ff88;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+         .athlete-img{
+            text-align: center;
+            align-items: center;
+           position: absolute;
+           top: 439px;
+           left: 0%;
+          object-fit: cover;
+           width: 100%;
+           height: 50%;
+           
+        }
+         .form-panel {
+            flex: 1;
+            background: linear-gradient(135deg,black, rgba(0, 0, 0, 0.8));
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            color: #ffffff;
+            position: relative;
+            min-height: 650px;
+        }
+         .form-panel {
+            flex: 1.2;
+            padding: 40px;
+            background-color: #0e131f;
+            border: 1px solid #1a2333;
+            border-radius: 0 20px 20px 0;
+        }
+         .form-panel h2 {
+            color: #ffffff;
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+        }
+        .form-group {
+            margin-bottom: 18px;
+        }
+         .form-group label {
+            display: block;
+            color: #a0aec0;
+            font-size: 0.85rem;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: #a0aec0;
+        }
+
+        .form-group input, 
+        .form-group select, 
+        .form-group textarea {
+            width: 100%;
+            background-color: #161c2a;
+            border: 1px solid #242f47;
+            border-radius: 8px;
+            padding: 12px;
+            color: #ddd3d3;
+            font-size: 0.95rem;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+        .form-group input:focus, 
+        .form-group select:focus, 
+        .form-group textarea:focus {
+            border-color: #00e676;
+        }
+        .submit-btn {
+            width: 100%;
+            background-color: #00e676;
+            color: #000000;
+            border: none;
+            border-radius: 8px;
+            padding: 14px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            margin-top: 10px;
+        }
+        .submit-btn:hover {
+            background-color: #00c864;
+        }
+       
+
+
+
+
+
+
+
+
+.container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 1500px;
+    }
+
+
+    /* display: flex; flex-direction: column; padding: 50px; */
+
+   
+    
+    /* Indoor sports page styling */
+
+.insport-heading{
+    color: rgb(250, 250, 250);
+}
+
+/* Activeties Page styling */
+
+
+
+/* Main Content Area */
+.content-container {
+    max-width: 1000px;
+    margin: 50px auto 0 auto;
+}
+
+.page-title {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+/* Activities List & Cards */
+.activities-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.activity-card {
+    background: linear-gradient(135deg, #0d1520, #090f16);
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    padding: 15px 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s;
+}
+
+.activity-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(0, 255, 102, 0.2);
+}
+
+/* Date Box Styles */
+.date-box {
+    background-color: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-right: 25px;
+}
+
+.date-num {
+    color: #ffcc00; /* Gold/Yellow color for dates */
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.date-month {
+    color: #abb0bb;
+    font-size: 11px;
+    font-weight: 600;
+    margin-top: 4px;
+}
+
+/* Text inside cards */
+.activity-details h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+.activity-details p {
+    font-size: 13px;
+    color: #8a929e;
+}
+   

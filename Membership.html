@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Enter your description here" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>RAYAN SPORTS</title>
+    <style>
+
+    </style>
+</head>
+
+<body>
+
+    <header class="container">
+        <nav class="navbar navbar-expand-lg navbar-dark  ">
+            <div class="container-fluid">
+                <a class="navbar-brand " href="" style="display: flex; flex-direction: column;"><span
+                        style="color: rgb(12, 197, 12); font-size: 30px; font-weight: 560; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">RAYAN</span><span
+                        style=" margin-top: -2px; font-size: 18px; ">SPORTS CLUB</span></a>
+                <button data-bs-toggle="collapse" data-bs-target="#anchor" class=" navbar-toggler"><span
+                        class="navbar-toggler-icon  "></span></button>
+                <div class="collapse navbar-collapse" id="anchor">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item "><a class="nav-link " href="index.html">Home</a></li>
+                        <li class="nav-item "><a class="nav-link" href="indoor.html">Indoor</a></li>
+                        <li class="nav-item "><a class="nav-link" href="Outdoor.html">Outdoor</a></li>
+                        <li class="nav-item "><a class="nav-link" href="Activties.html">Activties</a></li>
+                        <li class="nav-item "><a class="nav-link active" href="Membership.html">Membership</a></li>
+                        <li class="nav-item "><a class="nav-link " href="Gallery.html">Gallery</a></li>
+                        <li class="nav-item "><a class="nav-link" href="Feedback.html">Feedback</a></li>
+                        <li class="nav-item "><a class="nav-link" href="Contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <a href="Membership.html"><button class="joinbtn btn  ms-5">Join Now ></button></a>
+            </div>
+        </nav>
+    </header>
+
+
+
+
+
+    <main>
+
+        <div class="container row membership-container">
+            <div class=" col-lg-6 col-md-6 col-sm-12 promo-panel d-none d-md-block d-lg-block">
+                <div class="promo-content">
+                    <h1>Join Ryan Sports Club</h1>
+                    <p>Be a part of our Sports Family</p>
+
+                    <ul class="benefits-list">
+                        <li>Priority Booking</li>
+                        <li>Exclusive Discounts</li>
+                        <li>Access to Tournaments</li>
+                        <li>Special Member Events</li>
+                    </ul>
+                </div>
+                <div class="athlete-img"><img src="https://png.pngtree.com/png-vector/20250518/ourmid/pngtree-soccer-player-holding-ball-png-image_16316240.png" alt=""></div>
+            </div>
+
+            <div class=" col-lg-6 col-md-6 col-sm-12 form-panel">
+                <h2>Membership Form</h2>
+                <form action="#" method="POST">
+
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Usaid raza " required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="+92 339 ****233" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dob">Date of Birth</label>
+                        <input type="date" id="dob" name="dob" placeholder="Enter your date of birth" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sport">Select Sport</label>
+                        <select id="sport" name="sport" required>
+                            <option value="" disabled selected hidden>Select Sport</option>
+                            <option value="football">Football (Soccer)</option>
+                            <option value="cricket">Cricket</option>
+                            <option value="basketball">Basketball</option>
+                            <option value="tennis">Tennis</option>
+                            <option value="takken 3">Takken 3</option>
+                            <option value="solo leveling">Solo Leveling</option>
+                            <option value="pubg">PUBG</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Address</label>
+                        <textarea id="address" name="address" placeholder="Gulshan e Hadeed " required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn" onclick="joinNow()" >Join Now</button>
+                </form>
+            </div>
+        </div>   
+         
+
+            <footer class="contaier-fluid mb-3" style="margin-top: 100px;">
+                <div class="row mx-2 ">
+
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5"
+                        style="display: flex; flex-direction: column; margin-top: -20px; ">
+                        <span
+                            style="color: rgb(12, 197, 12); font-size: 33px; font-weight: 560; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">RAYAN</span><span
+                            style=" margin-top: -2px; font-size: 17px; color: white; ">SPORTS CLUB</span>
+                        <div class="d-flex flex-column mt-3 " style="color: rgb(190, 183, 183);">
+                            <span>One Platform for all </span><span> sports lovers.Play </span> <span> Complete
+                                Conquere</span>
+                        </div>
+                        <div class="d-flex flex-row"><i class="bi bi-facebook mx-2 text-white fb-icon"></i><i
+                                class="bi bi-linkedin mx-2 text-white linkdinicon"></i><i
+                                class="bi bi-twitter mx-2 text-white twittericon"></i><i
+                                class="bi bi-youtube mx-2 text-white outubeicon"></i></div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 col-sm-12" style="display: flex; flex-direction: column;">
+                        <span style="font-size: 20px; color: white;" class="mb-3">Quick Links</span>
+                        <a href="index.html" class="footerlinks">Home</a>
+                        <a href="indoor.html" class="footerlinks">Indoor</a>
+                        <a href="Outdoor.html" class="footerlinks">Outdoor Sports</a>
+                        <a href="Gallery.html" class="footerlinks">Gallery</a>
+
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 col-sm-12" style="display: flex; flex-direction: column;">
+                        <span style="font-size: 20px; color: white;" class="mb-3">Support</span>
+                        <a href="" class="footerlinks">About</a>
+                        <a href="#" class="footerlinks">Contact</a>
+                        <a href="#" class="footerlinks">Terms & conditions</a>
+                        <a href="#" class="footerlinks">Privacy Policy</a>
+
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 col-sm-12" style="display: flex; flex-direction: column;">
+                        <span style="font-size: 20px; color: white;" class="mb-3"> New sletter</span>
+                        <p style="color: rgb(190, 183, 183);">Subscribe to get updates on offers & tournaments</p>
+                        <div> <input type="search" placeholder="Enter Your email"><a href="#" class="subbtn"> <i
+                                    class="bi bi-clipboard-check-fill clipbtn text-white"></i></a></div>
+
+                    </div>
+
+                </div>
+            </footer>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+    <script src="script.js">
+        url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+    </script>
+    <script>
+        function joinNow() {
+            alert("🎉 Congratulations! You have joined Rayan Sports.");
+        }
+
+    </script>
+</body>
+
+</html>
